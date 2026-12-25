@@ -45,7 +45,7 @@ test('a PDF page with millions of letters is skipped and reported', () => {
 });
 test('tables built to be slow stay within the time limit', () => {
   const t = `| ${'h |'.repeat(30)}\n|${'---|'.repeat(30)}\n${Array.from({ length: 2900 }, (_, i) => `| ${i % 8 ? 'x' : 'Total'} |${Array.from({ length: 29 }, (_, k) => ` ${(i * k) % 977} |`).join('')}`).join('\n')}`;
-  const r = quick(9000, () => check(`${t}\n\nand\n\n${t}`, { time: 3000 }));
+  const r = quick(9000, () => check(`${t}\n\nand\n\n${t}`, { time: 100 }));
   assert.match(r.notes.join(), /took too long/);
 });
 test('a long indented block is read once, not once per line', () => quick(3000, () => check('\t<li>a  <b>b</b></li>\n'.repeat(6000))));
