@@ -10,10 +10,10 @@ Arithmetic, not judgement: it recomputes totals, line amounts, shares, growth an
 ## Run it
 
 ```bash
-npx --yes github:aijacob/aintmathing <file or folder> --json
+npx --yes aintmathing <file or folder> --json
 ```
 
-For text that is not in a file, pipe it: `... | npx --yes github:aijacob/aintmathing - --json`.
+For text that is not in a file, pipe it: `... | npx --yes aintmathing - --json`.
 
 Each result has a `status`:
 

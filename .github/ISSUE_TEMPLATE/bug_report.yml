@@ -29,4 +29,4 @@ body:
     id: where
     attributes:
       label: Web page or version
-      description: The web page, or the output of `npx github:aijacob/aintmathing --version`
+      description: The web page, or the output of `npx aintmathing --version`

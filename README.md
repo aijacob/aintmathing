@@ -18,6 +18,7 @@
 <p align="center">
   <a href="https://github.com/aijacob/aintmathing/actions/workflows/ci.yml"><img src="https://github.com/aijacob/aintmathing/actions/workflows/ci.yml/badge.svg?branch=main" alt="Test status"></a>
   <a href="https://github.com/aijacob/aintmathing/releases/latest"><img src="https://img.shields.io/github/v/release/aijacob/aintmathing?color=1b2742" alt="Latest release"></a>
+  <a href="https://www.npmjs.com/package/aintmathing"><img src="https://img.shields.io/npm/v/aintmathing?color=1b2742" alt="npm version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1b2742" alt="MIT licence"></a>
   <a href="package.json"><img src="https://img.shields.io/badge/runtime_dependencies-0-1b2742" alt="No runtime dependencies"></a>
 </p>
@@ -49,7 +50,7 @@ This is [Table 324](https://www2.census.gov/library/publications/2011/compendia/
 **In a terminal:**
 
 ```bash
-npx github:aijacob/aintmathing proposal.docx
+npx aintmathing proposal.docx
 ```
 
 ```text
@@ -93,10 +94,10 @@ Two levels keep it honest. **Wrong** means the document's own numbers prove it. 
 Needs Node 20.12 or newer. There is nothing else to install.
 
 ```bash
-npx github:aijacob/aintmathing quote.pdf budget.xlsx  # check some files
-npx github:aijacob/aintmathing ./proposals            # check a folder
-pbpaste | npx github:aijacob/aintmathing -            # check what you copied (Mac)
-Get-Clipboard | npx github:aijacob/aintmathing -      # the same in PowerShell
+npx aintmathing quote.pdf budget.xlsx  # check some files
+npx aintmathing ./proposals            # check a folder
+pbpaste | npx aintmathing -            # check what you copied (Mac)
+Get-Clipboard | npx aintmathing -      # the same in PowerShell
 ```
 
 | Option | What it does |
@@ -113,7 +114,7 @@ It exits with 0 when the numbers hold up, 1 when something is wrong, and 2 when 
 <summary>Use it from JavaScript</summary>
 
 ```bash
-npm install github:aijacob/aintmathing
+npm install aintmathing
 ```
 
 ```js
