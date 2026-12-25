@@ -34,7 +34,7 @@ const ready = (page, name) => page.waitForFunction((n) => document.getElementByI
   await page.addStyleTag({ content: 'main{max-width:none!important}.ask,.findings,.result-head,header{display:none!important}.desk,.marked{display:block!important;padding:0!important}.sheet{box-shadow:none!important;border-radius:0!important}' });
   await page.waitForTimeout(2500);
   const svg = page.locator('#paper svg').first();
-  await svg.evaluate((s) => { const v = s.getAttribute('viewBox').split(' ').map(Number); s.setAttribute('viewBox', `${v[0] + 12} 64 ${v[2] - 20} 206`); s.parentElement.style.width = '1500px'; });
+  await svg.evaluate((s) => { const v = s.getAttribute('viewBox').split(' ').map(Number); s.setAttribute('viewBox', `${v[0] + 12} 66 ${(v[2] - 20) * 0.826} 202`); s.parentElement.style.width = '1240px'; });
   await svg.screenshot({ path: join(root, 'assets/arrests.png') });
   await page.close();
 }
