@@ -1,6 +1,6 @@
 {
   "name": "aintmathing",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Spellcheck for numbers. Finds totals that don't add up, wrong percentages and dates on the wrong weekday in PDF, Word, Excel, PowerPoint and Markdown files. No AI, no upload.",
   "type": "module",
   "bin": { "aintmathing": "bin/aintmathing.js" },

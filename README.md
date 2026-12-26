@@ -136,7 +136,7 @@ Marks the line in the pull request where the numbers go wrong.
 
 ```yaml
 - uses: actions/checkout@v7
-- uses: aijacob/aintmathing@v1.0.0
+- uses: aijacob/aintmathing@v1.0.1
   with:
     path: docs reports
 ```
@@ -145,7 +145,7 @@ Or before every commit, with [pre-commit](https://pre-commit.com):
 
 ```yaml
 - repo: https://github.com/aijacob/aintmathing
-  rev: v1.0.0
+  rev: v1.0.1
   hooks:
     - id: aintmathing
 ```
